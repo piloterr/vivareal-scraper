@@ -185,7 +185,7 @@ Example response from the API reference, abridged — real values depend on the 
 | `area` | integer |  |
 | `city` | string |  |
 | `iptu` | integer |  |
-| `floor` | object |  |
+| `floor` | null |  |
 | `price` | integer |  |
 | `title` | string |  |
 | `images` | string[] |  |
