@@ -15,8 +15,8 @@ Use it for property price monitoring, market analytics, investment sourcing or r
 
 | Endpoint | Path | Credits | What you get |
 |---|---|---|---|
-| [Viva Real Property API](#viva-real-property-api) | `/v2/vivareal/property` | 1 | Read one Viva Real property from its URL. The price follows the operation of that URL, so a sale link stays a sale price. |
-| [Viva Real Search API](#viva-real-search-api) | `/v2/vivareal/search` | 1 | Search Viva Real by city and operation, sale or rent. Page with pagina. Development cards and 'from' prices are left out. |
+| [Viva Real Property API](#viva-real-property-api) | `/v2/vivareal/property` | 100 | Read one Viva Real property from its URL. The price follows the operation of that URL, so a sale link stays a sale price. |
+| [Viva Real Search API](#viva-real-search-api) | `/v2/vivareal/search` | 100 | Search Viva Real by city and operation, sale or rent. Page with pagina. Development cards and 'from' prices are left out. |
 
 ## Table of contents
 
@@ -49,7 +49,7 @@ pip install requests        # Python
 
 Read one Viva Real property from its URL. The price follows the operation of that URL, so a sale link stays a sale price.
 
-`GET | POST https://api.piloterr.com/v2/vivareal/property` · **1 credit per request** · [Full reference](https://app.piloterr.com/openapi)
+`GET | POST https://api.piloterr.com/v2/vivareal/property` · **100 credits per request** · [Full reference](https://app.piloterr.com/openapi)
 
 ### Request parameters
 
@@ -210,7 +210,7 @@ Example response from the API reference, abridged — real values depend on the 
 
 Search Viva Real by city and operation, sale or rent. Page with pagina. Development cards and 'from' prices are left out.
 
-`GET | POST https://api.piloterr.com/v2/vivareal/search` · **1 credit per request** · [Full reference](https://app.piloterr.com/openapi)
+`GET | POST https://api.piloterr.com/v2/vivareal/search` · **100 credits per request** · [Full reference](https://app.piloterr.com/openapi)
 
 ### Request parameters
 
@@ -413,7 +413,7 @@ No. Piloterr handles rendering, proxy rotation and retries on its side. You only
 
 ### How much does a request cost?
 
-Credits per call: `/v2/vivareal/property` **1**, `/v2/vivareal/search` **1**. See the [Piloterr website](https://www.piloterr.com) for plans.
+Credits per call: `/v2/vivareal/property` **100**, `/v2/vivareal/search` **100**. See the [Piloterr website](https://www.piloterr.com) for plans.
 
 ### What data does the Viva Real API return?
 
